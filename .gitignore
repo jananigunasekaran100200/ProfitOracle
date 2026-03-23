@@ -1,0 +1,27 @@
+# Secrets and Credentials
+.env
+*.env
+secrets.json
+api_keys.py
+
+# Python environment
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+
+# Node.js (Frontend)
+node_modules/
+dist/
+build/
+.next/
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
